@@ -33479,5 +33479,49 @@
     ],
     "result": "https://urlscan.io/api/v1/result/01a1630d-d324-76f4-acc6-4c953ecc3dd8/",
     "screenshot": "https://urlscan.io/screenshots/01a1630d-d324-76f4-acc6-4c953ecc3dd8.png"
+  },
+  {
+    "submitter": {},
+    "canonical": {
+      "task": {
+        "url": "skaedbraearaquiet.life/ext-b.4f9db6afd06a.js"
+      },
+      "page": {
+        "url": "skaedbraearaquiet.life/ext-b.4f9db6afd06a.js"
+      }
+    },
+    "task": {
+      "visibility": "public",
+      "method": "api",
+      "domain": "skaedbraearaquiet.life",
+      "apexDomain": "skaedbraearaquiet.life",
+      "time": "2026-11-27T00:09:00.248Z",
+      "uuid": "01a21a55-6065-769b-9343-5dc5ebe912b5",
+      "url": "https://skaedbraearaquiet.life/ext-b.4f9db6afd06a.js"
+    },
+    "stats": {
+      "uniqIPs": 1,
+      "uniqCountries": 0,
+      "dataLength": 192753,
+      "encodedDataLength": 184838,
+      "requests": 2
+    },
+    "page": {
+      "domainAgeDays": 68,
+      "domain": "skaedbraearaquiet.life",
+      "apexDomainAgeDays": 68,
+      "apexDomain": "skaedbraearaquiet.life",
+      "title": "skaedbraearaquiet.life",
+      "url": "https://skaedbraearaquiet.life/ext-b.4f9db6afd06a.js"
+    },
+    "labels": [],
+    "_id": "01a21a55-6065-769b-9343-5dc5ebe912b5",
+    "_score": null,
+    "sort": [
+      1795738140248,
+      "01a21a55-6065-769b-9343-5dc5ebe912b5"
+    ],
+    "result": "https://urlscan.io/api/v1/result/01a21a55-6065-769b-9343-5dc5ebe912b5/",
+    "screenshot": "https://urlscan.io/screenshots/01a21a55-6065-769b-9343-5dc5ebe912b5.png"
   }
 ]
