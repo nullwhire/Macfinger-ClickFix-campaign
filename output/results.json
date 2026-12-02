@@ -33523,5 +33523,48 @@
     ],
     "result": "https://urlscan.io/api/v1/result/01a21a55-6065-769b-9343-5dc5ebe912b5/",
     "screenshot": "https://urlscan.io/screenshots/01a21a55-6065-769b-9343-5dc5ebe912b5.png"
+  },
+  {
+    "submitter": {},
+    "canonical": {
+      "task": {
+        "url": "velvet-otter-glagceis.life/t.js"
+      },
+      "page": {
+        "url": "velvet-otter-glagceis.life/t.js"
+      }
+    },
+    "task": {
+      "visibility": "public",
+      "method": "api",
+      "domain": "velvet-otter-glagceis.life",
+      "apexDomain": "velvet-otter-glagceis.life",
+      "time": "2026-12-02T08:59:43.667Z",
+      "uuid": "01a235fa-b8db-7015-8540-e60c37f31692",
+      "url": "https://velvet-otter-glagceis.life/t.js?site=2d103944d5fee8b60585930b0231be86"
+    },
+    "stats": {
+      "uniqIPs": 1,
+      "uniqCountries": 0,
+      "dataLength": 0,
+      "encodedDataLength": 0,
+      "requests": 1
+    },
+    "page": {
+      "domainAgeDays": 71,
+      "domain": "velvet-otter-glagceis.life",
+      "apexDomainAgeDays": 71,
+      "apexDomain": "velvet-otter-glagceis.life",
+      "url": "https://velvet-otter-glagceis.life/t.js?site=2d103944d5fee8b60585930b0231be86"
+    },
+    "labels": [],
+    "_id": "01a235fa-b8db-7015-8540-e60c37f31692",
+    "_score": null,
+    "sort": [
+      1796201983667,
+      "01a235fa-b8db-7015-8540-e60c37f31692"
+    ],
+    "result": "https://urlscan.io/api/v1/result/01a235fa-b8db-7015-8540-e60c37f31692/",
+    "screenshot": "https://urlscan.io/screenshots/01a235fa-b8db-7015-8540-e60c37f31692.png"
   }
 ]
